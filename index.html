@@ -9,35 +9,35 @@
         </div>
         <div class="float-container">
             <div class="float-child">
-            <h2>Individual Items</h2>
+                <h2>Individual Items</h2>
                 <form class="form">
                     <div class="itemPrice">
                     <input type="text" name="name" id="name-1" placeholder="Name">
-                    <div class="item-row">
-                        <input type="text" name="itemInd" class="itemInd-1" placeholder="Item" required> 
-                        <input type="number" step="any" name="priceInd" class="priceInd-1" placeholder="Price" onsubmit="addRow()"> <br>
-                        <submit type="submit"></submit>
-                    </div>
+                        <div class="item-row">
+                            <input type="text" name="itemInd" class="itemInd-1" placeholder="Item" required> 
+                            <input type="number" step="any" name="priceInd" class="priceInd-1" placeholder="Price" onsubmit="addRow()"> <br>
+                            <submit type="submit"></submit>
+                        </div>
                     </div>
                     <button class="button" type="submit" onclick="calculateTotalInd(event)">Done</button>
                 </form>
 
-            <template id="formTemplate">
-                <form class="form">
-                    <div class="itemPrice">
-                    <input type="text" name="name" id="name-1" placeholder="Name">
-                    <div class="item-row">
-                        <input type="text" name="itemInd" class="itemInd-1" placeholder="Item" required> 
-                        <input type="number" step="any" name="priceInd" class="priceInd-1" placeholder="Price" required> <br>
-                        <submit type="submit"></submit>
-                    </div>
-                    </div>
-                    <button class="button" type="submit" onclick="calculateTotalInd(event)">Done</button>
-                </form>
-            </template>
+                <template id="formTemplate">
+                    <form class="form">
+                        <div class="itemPrice">
+                        <input type="text" name="name" id="name-1" placeholder="Name">
+                            <div class="item-row">
+                                <input type="text" name="itemInd" class="itemInd-1" placeholder="Item" required> 
+                                <input type="number" step="any" name="priceInd" class="priceInd-1" placeholder="Price" required> <br>
+                                <submit type="submit"></submit>
+                            </div>
+                        </div>
+                        <button class="button" type="submit" onclick="calculateTotalInd(event)">Done</button>
+                    </form>
+                </template>
 
-            <div class="formContainer" id="formContainer"></div>
-            <button id="add" class="button" onclick="cloneForm()">Add</button>
+                <div class="formContainer" id="formContainer"></div>
+                <button id="add" class="button" onclick="cloneForm()">Add</button>
             </div>
             <div class="float-child" id="shared">
                 <h2>Shared Items</h2>
@@ -45,9 +45,9 @@
                     <form class="form" id="nameItemPrice">
                         <h3 style="font-size: small;">Enter the names of those who want this item below</h3>
                         <div class="item-row" id="nameImPc">
-                        <input type="text" class="names" id="names" name="names" placeholder="Names"> <br>
-                        <input type="text" class="item" name="item" placeholder="Item" required> <br>
-                        <input type="number" step="any" class="price" name="price" placeholder="Price" required> <br>
+                            <input type="text" class="names" id="names" name="names" placeholder="Names"> <br>
+                            <input type="text" class="item" name="item" placeholder="Item" required> <br>
+                            <input type="number" step="any" class="price" name="price" placeholder="Price" required> <br>
                         </div>
                     </form>
                 </div>
@@ -59,7 +59,7 @@
         <div class="overlay" id="overlay">
             <div class="popup">
                 <div class="summary" id="summary">
-                <h1 id="text">Summary</h1>
+                    <h1 id="text">Summary</h1>
                 </div>
             </div>
         </div>
